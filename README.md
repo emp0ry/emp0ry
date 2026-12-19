@@ -11,14 +11,14 @@
 </a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=emp0ry&label=Profile%20Views&color=8b5cf6&style=for-the-badge" alt="Profile views" />
-  <a href="https://github.com/emp0ry?tab=followers"><img src="https://img.shields.io/github/followers/emp0ry?label=Followers&style=for-the-badge&color=8b5cf6&labelColor=1a1b27&logo=github" alt="Followers" /></a>
-  <a href="https://github.com/emp0ry?tab=repositories"><img src="https://img.shields.io/badge/Focus-Open%20Source-c084fc?style=for-the-badge&labelColor=1a1b27" alt="Focus" /></a>
+  <img src="https://shieldcn.dev/views/user/emp0ry.svg?base=2704&amp;label=Profile%20Views&amp;size=sm&amp;color=8b5cf6&amp;split=true&amp;labelColor=1a1b27" alt="Profile views" />
+  <a href="https://github.com/emp0ry?tab=followers"><img src="https://shieldcn.dev/github/followers/emp0ry.svg?size=sm&amp;label=Followers&amp;color=8b5cf6&amp;split=true&amp;labelColor=1a1b27" alt="Followers" /></a>
+  <a href="https://github.com/emp0ry?tab=repositories"><img src="https://shieldcn.dev/badge/Focus-Open_Source-c084fc.svg?size=sm&amp;split=true&amp;labelColor=1a1b27" alt="Focus" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/emp0ry"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.buymeacoffee.com/emp0ry" target="_blank"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" /></a>
+  <a href="https://github.com/emp0ry"><img src="https://shieldcn.dev/badge/GitHub-Profile-181717.svg?size=sm&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.buymeacoffee.com/emp0ry" target="_blank"><img src="https://shieldcn.dev/badge/Buy_Me_A_Coffee-Support-FFDD00.svg?size=sm&amp;logo=buymeacoffee&amp;logoColor=111827" alt="Buy Me A Coffee" /></a>
 </p>
 
 </div>
@@ -128,7 +128,7 @@ currently:   "Shipping open-source projects ☕"
 If you like my projects and want to support my open-source work:
 
 <a href="https://www.buymeacoffee.com/emp0ry" target="_blank">
-  <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
+  <img src="https://shieldcn.dev/badge/Buy_Me_A_Coffee-FFDD00.svg?size=sm&amp;logo=buymeacoffee&amp;logoColor=111827" alt="Buy Me A Coffee" />
 </a>
 
 </div>
